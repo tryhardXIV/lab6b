@@ -1,0 +1,450 @@
+/* Загальні налаштування */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f5f5;
+    color: #111111;
+    line-height: 1.6;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+h1, h2, h3, p {
+    margin-top: 0;
+}
+
+/* Шапка сайту */
+
+header {
+    background: #111111;
+    color: white;
+    border-bottom: 1px solid #333333;
+}
+
+.header-container {
+    max-width: 1500px;
+    margin: auto;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: 900;
+    letter-spacing: -2px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+nav a {
+    padding: 10px 18px;
+    border-radius: 6px;
+    color: #bbbbbb;
+    transition: 0.25s;
+}
+
+nav a:hover,
+nav a.active {
+    background: white;
+    color: black;
+}
+
+/* Головна сторінка */
+
+.hero {
+    background: #111111;
+    color: white;
+    padding: 70px 5%;
+}
+
+.hero-container {
+    max-width: 1400px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 5vw, 80px);
+    line-height: 1.05;
+    letter-spacing: -2px;
+    margin-bottom: 25px;
+}
+
+.hero p {
+    color: #bbbbbb;
+    font-size: 18px;
+}
+
+.hero img {
+    width: 100%;
+    border-radius: 16px;
+    filter: grayscale(100%);
+}
+
+.label {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #888888;
+    margin-bottom: 20px;
+}
+
+/* Приховування зайвих написів */
+
+.hero .label,
+.page-heading .label {
+    display: none;
+}
+
+/* Кнопки */
+
+.button {
+    display: inline-block;
+    padding: 15px 28px;
+    background: white;
+    color: black;
+    font-weight: bold;
+    border-radius: 6px;
+    margin-top: 15px;
+    transition: 0.25s;
+}
+
+.button:hover {
+    background: #cccccc;
+}
+
+/* Основні блоки */
+
+.container {
+    max-width: 1600px;
+    margin: auto;
+    padding: 60px 5%;
+}
+
+.section-title {
+    font-size: clamp(28px, 4vw, 48px);
+    line-height: 1.2;
+    letter-spacing: -1px;
+    margin-bottom: 30px;
+}
+
+/* Картки */
+
+.cards {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    color: #111111;
+    border: 1px solid #dddddd;
+    border-radius: 14px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px #00000012;
+}
+
+.card img {
+    width: 100%;
+    height: 280px;
+    object-fit: contain;
+    background: white;
+    padding: 15px;
+    filter: grayscale(100%);
+    transition: 0.3s;
+}
+
+.card:hover img {
+    filter: grayscale(0%);
+}
+
+.card-content {
+    padding: 25px;
+}
+
+.card-content h2,
+.card-content h3 {
+    margin-bottom: 10px;
+}
+
+.card-content p {
+    color: #666666;
+}
+
+.card-link {
+    font-weight: bold;
+}
+
+/* Інформаційні блоки */
+
+.info-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.info-block {
+    width: 100%;
+    background: white;
+    color: #111111;
+    padding: 35px;
+    border: 1px solid #dddddd;
+    border-radius: 14px;
+}
+
+.info-block h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.info-block p {
+    margin-bottom: 15px;
+}
+
+.info-block ul {
+    padding-left: 25px;
+    margin-bottom: 20px;
+}
+
+.info-block li {
+    margin-bottom: 5px;
+}
+
+.info-block a {
+    text-decoration: underline;
+}
+
+.info-block a:hover {
+    color: #666666;
+}
+
+/* Каталог */
+
+.page-heading {
+    padding: 60px 5%;
+    background: #111111;
+    color: white;
+}
+
+.page-heading h1 {
+    font-size: clamp(36px, 6vw, 72px);
+    line-height: 1.1;
+    letter-spacing: -2px;
+    margin-bottom: 15px;
+}
+
+.page-heading p {
+    color: #bbbbbb;
+    margin-bottom: 0;
+}
+
+.product-category {
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #777777;
+    text-transform: uppercase;
+}
+
+.price {
+    font-size: 28px;
+    font-weight: 900;
+    margin-top: 20px;
+}
+
+.specifications {
+    list-style: none;
+    padding: 0;
+    color: #666666;
+}
+
+.specifications li {
+    padding: 8px 0;
+    border-bottom: 1px solid #eeeeee;
+}
+
+/* Таблиця характеристик */
+
+.table-wrapper {
+    overflow-x: auto;
+    border-radius: 12px;
+    border: 1px solid #dddddd;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th {
+    background: #111111;
+    color: white;
+    text-align: left;
+}
+
+th, td {
+    padding: 18px;
+    border-bottom: 1px solid #dddddd;
+}
+
+tr:nth-child(even) {
+    background: #eeeeee;
+}
+
+/* Мультимедіа */
+
+.media-page {
+    background: #111111;
+    color: white;
+}
+
+.video-section {
+    width: 100%;
+    background: black;
+}
+
+.video-section video {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 85vh;
+    object-fit: contain;
+}
+
+.audio-section {
+    max-width: 1400px;
+    margin: auto;
+    padding: 50px 5%;
+}
+
+.audio-box {
+    background: #222222;
+    border: 1px solid #333333;
+    border-radius: 16px;
+    padding: 30px;
+}
+
+.audio-box audio {
+    width: 100%;
+    display: block;
+    margin-top: 20px;
+}
+
+/* Нижня частина сайту */
+
+footer {
+    background: #111111;
+    color: #aaaaaa;
+    border-top: 1px solid #333333;
+    text-align: center;
+    padding: 35px 5%;
+    font-size: 14px;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+footer strong {
+    color: white;
+    font-size: 24px;
+}
+
+/* Адаптація під маленькі екрани */
+
+@media (max-width: 768px) {
+
+    .header-container {
+        justify-content: center;
+        flex-direction: column;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 5px;
+    }
+
+    nav a {
+        padding: 8px 12px;
+    }
+
+    .hero-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .hero {
+        padding: 40px 5%;
+    }
+
+    .container {
+        padding: 35px 5%;
+    }
+
+    .page-heading {
+        padding: 35px 5%;
+    }
+
+    .card img {
+        height: 240px;
+    }
+
+    .info-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .info-block {
+        padding: 20px;
+    }
+
+    .info-block h2 {
+        font-size: 24px;
+    }
+
+    .audio-box {
+        padding: 20px;
+    }
+
+    th, td {
+        padding: 12px;
+    }
+}
